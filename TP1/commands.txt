@@ -1,0 +1,7 @@
+ls > TP1/catalog.txt
+date >> TP1/catalog.txt
+ls | grep 'fruit' > fruits.txt
+ls | grep -v 'fruit' | grep -v 'txt' > legumes.txt
+ls | grep -v 'txt' |grep -v / | head -n 5 > 5premiere.txt
+wc -l colors     ou     wc -w colors
+
